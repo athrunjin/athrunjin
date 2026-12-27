@@ -28,5 +28,3 @@ What went wrong along the way is written down as well. One example from phone-ag
 ## Contact
 
 LinkedIn: [linkedin.com/in/athrun-jin-b005433b8](https://www.linkedin.com/in/athrun-jin-b005433b8/)
-
-Athrun is the name I go by; my legal name is Cheng Jin.
